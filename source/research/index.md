@@ -13,18 +13,23 @@ This boils down to three operating regimes: single-microsecond latency *within a
 Across these operating regimes, our research falls into one of the following overarching themes or combinations thereof.
 
 ## [Systems + AI](/publications/#/topic:Systems%20+%20AI)
-We focus on resource management for AI systems running on heterogeneous environments to improve their efficiency and performance.
-GPUs have emerged as a popular choice for AI-related data systems, with new hardware accelerators appearing every month.
-Few of them, if any, support software-defined resource sharing.
-One of our key focus areas is multi-scale resource sharing for AI accelerators for training, inference, and hyperparameter tuning workloads.
-We also work on planning and optimizing executions of distributed AI systems.
-Major projects include [Salus](https://github.com/SymbioticLab/Salus) and [Tiresias](https://github.com/SymbioticLab/Tiresias).
+We build systems that make training and serving modern AI models efficient at scale.
+As models grow larger and increasingly multimodal, their heterogeneous components and inputs break the assumptions behind existing infrastructure.
+Our recent focus is on distributed training of multimodal models and on serving systems for generative workloads ranging from any-to-any multimodal models to image generation.
+We also have a long line of work on GPU resource management, including cluster scheduling and resource sharing for training, inference, and hyperparameter tuning.
+Major projects include [Cornserve](https://cornserve.ai), [Cornstarch](https://github.com/cornstarch-org/Cornstarch), [Salus](https://github.com/SymbioticLab/Salus), and [Tiresias](https://github.com/SymbioticLab/Tiresias).
 
 ## [Energy-Efficient Systems](/publications/#/topic:Energy-Efficient%20Systems)
-The energy consumption of computing systems is increasing with the rising popularity of Big Data and AI.
-While the hardware community has invested considerable effort in energy optimizations, we observe that similar efforts on the software side are significantly lacking.
-[Our initiative](https://ml.energy) to understand and optimize the energy consumption of modern AI workloads is exposing new ways to understand energy consumption from software.
-Major projects include [Zeus](https://ml.energy/zeus), the first GPU energy-vs-training performance tradeoff optimizer for DNN training.
+Energy and power have become central bottlenecks for computing with the rise of AI.
+While the hardware community has invested considerable effort in energy optimizations, similar efforts on the software side are significantly lacking.
+[The ML.ENERGY initiative](https://ml.energy) measures, explains, and optimizes the energy consumption of AI training and inference from software, and extends to coordinating AI datacenters with the power grid.
+Major projects include [Zeus](https://ml.energy/zeus), the first GPU energy-vs-performance tradeoff optimizer for DNN training, and [the ML.ENERGY Leaderboard](https://ml.energy/leaderboard).
+
+## [Agentic AI](/publications/#/topic:Agentic%20AI)
+AI agents are moving from answering questions to carrying out long-running, multi-step tasks on their own.
+We build more capable and efficient agents, along with the systems to support them, for using computers, navigating the web, and automating reasoning and discovery.
+We also study how agents can reuse skills across tasks, websites, and robot embodiments, and how to rigorously evaluate them.
+Major projects include [Branch-and-Browse](https://github.com/SymbioticLab/Branch-and-Browse) and [ASPIRE](https://research.nvidia.com/labs/gear/aspire/).
 
 ## [Disaggregation](/publications/#/topic:Disaggregation)
 Modern datacenters often overprovision application memory to avoid performance cliffs, leading to 50% underutilization on average.
