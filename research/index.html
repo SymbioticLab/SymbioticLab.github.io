@@ -127,17 +127,21 @@ This boils down to three operating regimes: single-microsecond latency <em>withi
 <p><img src="/assets/latency-domains.png" alt="Overview" /></p>
 <p>Across these operating regimes, our research falls into one of the following overarching themes or combinations thereof.</p>
 <h2 id="systems-ai"><a href="/publications/#/topic:Systems%20+%20AI">Systems + AI</a><a class="headerlink" href="#systems-ai"></a></h2>
-<p>We focus on resource management for AI systems running on heterogeneous environments to improve their efficiency and performance.
-GPUs have emerged as a popular choice for AI-related data systems, with new hardware accelerators appearing every month.
-Few of them, if any, support software-defined resource sharing.
-One of our key focus areas is multi-scale resource sharing for AI accelerators for training, inference, and hyperparameter tuning workloads.
-We also work on planning and optimizing executions of distributed AI systems.
-Major projects include <a target="_blank" rel="noopener" href="https://github.com/SymbioticLab/Salus">Salus</a> and <a target="_blank" rel="noopener" href="https://github.com/SymbioticLab/Tiresias">Tiresias</a>.</p>
+<p>We build systems that make training and serving modern AI models efficient at scale.
+As models grow larger and increasingly multimodal, their heterogeneous components and inputs break the assumptions behind existing infrastructure.
+Our recent focus is on distributed training of multimodal models and on serving systems for generative workloads ranging from any-to-any multimodal models to image generation.
+We also have a long line of work on GPU resource management, including cluster scheduling and resource sharing for training, inference, and hyperparameter tuning.
+Major projects include <a target="_blank" rel="noopener" href="https://cornserve.ai">Cornserve</a>, <a target="_blank" rel="noopener" href="https://github.com/cornstarch-org/Cornstarch">Cornstarch</a>, <a target="_blank" rel="noopener" href="https://github.com/SymbioticLab/Salus">Salus</a>, and <a target="_blank" rel="noopener" href="https://github.com/SymbioticLab/Tiresias">Tiresias</a>.</p>
 <h2 id="energy-efficient-systems"><a href="/publications/#/topic:Energy-Efficient%20Systems">Energy-Efficient Systems</a><a class="headerlink" href="#energy-efficient-systems"></a></h2>
-<p>The energy consumption of computing systems is increasing with the rising popularity of Big Data and AI.
-While the hardware community has invested considerable effort in energy optimizations, we observe that similar efforts on the software side are significantly lacking.
-<a target="_blank" rel="noopener" href="https://ml.energy">Our initiative</a> to understand and optimize the energy consumption of modern AI workloads is exposing new ways to understand energy consumption from software.
-Major projects include <a target="_blank" rel="noopener" href="https://ml.energy/zeus">Zeus</a>, the first GPU energy-vs-training performance tradeoff optimizer for DNN training.</p>
+<p>Energy and power have become central bottlenecks for computing with the rise of AI.
+While the hardware community has invested considerable effort in energy optimizations, similar efforts on the software side are significantly lacking.
+<a target="_blank" rel="noopener" href="https://ml.energy">The ML.ENERGY initiative</a> measures, explains, and optimizes the energy consumption of AI training and inference from software, and extends to coordinating AI datacenters with the power grid.
+Major projects include <a target="_blank" rel="noopener" href="https://ml.energy/zeus">Zeus</a>, the first GPU energy-vs-performance tradeoff optimizer for DNN training, and <a target="_blank" rel="noopener" href="https://ml.energy/leaderboard">the ML.ENERGY Leaderboard</a>.</p>
+<h2 id="agentic-ai"><a href="/publications/#/topic:Agentic%20AI">Agentic AI</a><a class="headerlink" href="#agentic-ai"></a></h2>
+<p>AI agents are moving from answering questions to carrying out long-running, multi-step tasks on their own.
+We build more capable and efficient agents, along with the systems to support them, for using computers, navigating the web, and automating reasoning and discovery.
+We also study how agents can reuse skills across tasks, websites, and robot embodiments, and how to rigorously evaluate them.
+Major projects include <a target="_blank" rel="noopener" href="https://github.com/SymbioticLab/Branch-and-Browse">Branch-and-Browse</a> and <a target="_blank" rel="noopener" href="https://research.nvidia.com/labs/gear/aspire/">ASPIRE</a>.</p>
 <h2 id="disaggregation"><a href="/publications/#/topic:Disaggregation">Disaggregation</a><a class="headerlink" href="#disaggregation"></a></h2>
 <p>Modern datacenters often overprovision application memory to avoid performance cliffs, leading to 50% underutilization on average.
 Our research addresses this fundamental problem via practical memory disaggregation, whereby an application can leverage both local and remote memory by leveraging high-speed networks, and more recently with emerging CXL technology.
