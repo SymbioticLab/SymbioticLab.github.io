@@ -468,6 +468,14 @@ venues:
       name: ICLR 23 Workshop on Tackling Climate Change with Machine Learning
       date: 2023-05-04
       url: https://www.climatechange.ai/events/iclr2023
+  NeurIPS:
+    category: Conferences
+    occurrences:
+      - key: NeurIPS'26
+        name: The 40th Conference on Neural Information Processing Systems
+        date: 2026-12-06
+        url: https://neurips.cc/Conferences/2026
+        acceptance: 25.7%
   'NeurIPS D&B':
     category: Conferences
     occurrences:
