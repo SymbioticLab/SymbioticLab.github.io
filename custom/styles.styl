@@ -22,10 +22,29 @@ html {
     }
 }
 
-// center the paginator
+// center the paginator and place it right below the post list
 .archive, .tag, .category {
     .pagination {
         text-align: center;
+        margin-top: 0; // hexo-theme-next default: 120px
+
+        // no line above the paginator; underline each page number instead,
+        // which is what hexo-theme-next does on mobile
+        border-top: 0;
+
+        .page-number.current {
+            border-bottom-color: $pagination-active-border;
+        }
+
+        .prev, .next, .page-number {
+            margin-top: 0;
+            border-top: 0;
+            border-bottom: 1px solid $pagination-link-border;
+
+            &:hover {
+                border-bottom-color: $pagination-link-hover-border;
+            }
+        }
     }
 }
 
