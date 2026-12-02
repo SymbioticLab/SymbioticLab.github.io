@@ -1244,7 +1244,7 @@ pre code {
   vertical-align: middle;
 }
 .links-of-author a::before {
-  background: #1fff18;
+  background: #ff18cc;
   display: inline-block;
   margin-right: 3px;
   transform: translateY(-2px);
@@ -2664,6 +2664,37 @@ html {
 .tag .pagination,
 .category .pagination {
   text-align: center;
+  margin-top: 0;
+  border-top: 0;
+}
+.archive .pagination .page-number.current,
+.tag .pagination .page-number.current,
+.category .pagination .page-number.current {
+  border-bottom-color: #ccc;
+}
+.archive .pagination .prev,
+.tag .pagination .prev,
+.category .pagination .prev,
+.archive .pagination .next,
+.tag .pagination .next,
+.category .pagination .next,
+.archive .pagination .page-number,
+.tag .pagination .page-number,
+.category .pagination .page-number {
+  margin-top: 0;
+  border-top: 0;
+  border-bottom: 1px solid #eee;
+}
+.archive .pagination .prev:hover,
+.tag .pagination .prev:hover,
+.category .pagination .prev:hover,
+.archive .pagination .next:hover,
+.tag .pagination .next:hover,
+.category .pagination .next:hover,
+.archive .pagination .page-number:hover,
+.tag .pagination .page-number:hover,
+.category .pagination .page-number:hover {
+  border-bottom-color: var(--link-hover-color);
 }
 .footer .footer-inner {
   text-align: center;
