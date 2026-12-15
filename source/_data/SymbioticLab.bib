@@ -2660,3 +2660,23 @@ We present KAIROS, a context-aware power optimization system for agentic AI serv
 Scientific publication presents the outcome of a branching, iterative research process rather than the process itself, discarding the majority of what was discovered along the way. This compilation imposes two structural costs: a Storytelling Tax, where failed experiments, rejected hypotheses, and the branching exploration process are polished away; and an Engineering Tax, where the gap between reviewer-sufficient prose and agent-sufficient specification leaves critical implementation details unwritten. Tolerable for human readers, these costs become critical when AI agents must understand, reproduce, and extend published work. We introduce the Agent-Native Research Artifact (ARA), a protocol that replaces the narrative paper with an agent-executable research package structured around four layers: scientific logic, executable code with full specifications, an exploration graph that preserves the failures compilation discards, and evidence grounding every claim in raw outputs. We complement the protocol with the ARA ecosystem, a coordinated set of enabling components: the Live Research Manager (LRM) that captures decisions and dead ends during ordinary development, the ARA Compiler that translates legacy PDFs and repos into ARAs, and the ARA Seal, a four-level review pipeline (analogous to a grammar checker for prose), so artifacts are produced, imported, and verified automatically while human reviewers focus on significance, novelty, and taste. On PaperBench and RE-Bench, ARA raises question-answering accuracy from 72.4% to 93.7% and reproduction success from 56.0% to 62.7%. On RE-Bench's five open-ended extension tasks, preserved failure traces in ARA accelerate progress, but can also constrain a capable agent from exploring beyond prior runs.
   }
 }
+
+@Article{pinbeat:arxiv26,
+  author          = {Ruofan Wu and Shangdao Li and Jae-Won Chung and Bhargava Gopireddy and Shlok Agarwal and Zephan Sanghani and Jeff J. Ma and Helen Ngo and Deepak Narayanan and Sachin Idgunji and Mosharaf Chowdhury},
+  title           = {{PinBeat}: Optimizing {AI} Kernel Performance with Power-Centric Execution Planning},
+  year            = {2026},
+  month           = {Dec},
+  volume          = {abs/2612.20682},
+  archivePrefix   = {arXiv},
+  eprint          = {2612.20682},
+  url             = {https://arxiv.org/abs/2612.20682},
+  publist_confkey = {arXiv:2612.20682},
+  publist_link    = {paper || https://arxiv.org/abs/2612.20682},
+  publist_topic   = {Systems + AI},
+  publist_topic   = {Energy-Efficient Systems},
+  publist_abstract = {
+Modern AI workloads often hit GPU power limits before reaching peak compute throughput or memory bandwidth, forcing the GPU to throttle its clock frequency. In this regime, a kernel with fewer cycles is not necessarily faster; performance depends on both cycle count and operating frequency. Existing deep learning compilers and kernel libraries, however, take a cycle-centric view and optimize for cycle count alone. While cycle count is set by the slowest hardware compute and memory pipeline, power draw, which determines frequency, aggregates activity across all pipelines. As a result, cycle-centric approaches cannot reason about both and often pick kernels that are faster on paper but slower in practice.
+
+We present PinBeat, a power-centric kernel optimization and execution system. Its cycle-power cost model accounts for cycle count alongside average and transient power draw, letting an analytical planner optimize for actual execution time without costly on-device autotuning. PinBeat decouples kernel scheduling from operator computation and hardware details, enabling the planner to generalize across operators and GPU generations. After planning, a dynamic in-kernel scheduler executes the chosen plan while adapting at runtime to each GPU instance's physical SM layout. Compared to state-of-the-art libraries and compilers on NVIDIA GB200 and Rubin GPUs, PinBeat improves operator performance by 1.28x on average (up to 5.55x) and reduces end-to-end prefill latency by 1.17x on average (up to 1.42x).
+  }
+}
