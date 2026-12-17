@@ -2680,3 +2680,21 @@ Modern AI workloads often hit GPU power limits before reaching peak compute thro
 We present PinBeat, a power-centric kernel optimization and execution system. Its cycle-power cost model accounts for cycle count alongside average and transient power draw, letting an analytical planner optimize for actual execution time without costly on-device autotuning. PinBeat decouples kernel scheduling from operator computation and hardware details, enabling the planner to generalize across operators and GPU generations. After planning, a dynamic in-kernel scheduler executes the chosen plan while adapting at runtime to each GPU instance's physical SM layout. Compared to state-of-the-art libraries and compilers on NVIDIA GB200 and Rubin GPUs, PinBeat improves operator performance by 1.28x on average (up to 5.55x) and reduces end-to-end prefill latency by 1.17x on average (up to 1.42x).
   }
 }
+
+@Article{dedale:arxiv26,
+  author          = {Xinting Jiang and Jae-Won Chung and Anhang Li and Ruofan Wu and Junyi Luo and Mosharaf Chowdhury and Dennis Sylvester and Mehdi Saligane},
+  title           = {{D{\'e}dale}: Exploring Spatiotemporal {DVFS} for Concurrent Workloads on Power-Limited {GPUs}},
+  year            = {2026},
+  month           = {Dec},
+  volume          = {abs/2612.19598},
+  archivePrefix   = {arXiv},
+  eprint          = {2612.19598},
+  url             = {https://arxiv.org/abs/2612.19598},
+  publist_confkey = {arXiv:2612.19598},
+  publist_link    = {paper || https://arxiv.org/abs/2612.19598},
+  publist_topic   = {Systems + AI},
+  publist_topic   = {Energy-Efficient Systems},
+  publist_abstract = {
+Power limits often constrain GPU performance. Temporal dynamic voltage and frequency scaling (DVFS) adjusts a single shared voltage and clock across all cores over time, so power throttling affects all concurrent kernels. Spatiotemporal DVFS gives groups of cores independent voltages and frequencies, allowing a GPU to devote more power to work that determines completion time. We present D&eacute;dale-Sim, an event-driven simulator for exploring when temporal and spatiotemporal DVFS can save energy or improve performance on a single GPU. Using microbenchmarks and one kernel profile per workload, D&eacute;dale-Sim predicts the power and latency of concurrent kernels. It simulates how each domain's voltage and frequency change over time as the power controller responds to board power, including voltage regulator losses and temperature-dependent leakage. As new operating points take effect, it updates kernel progress and power draw, accounting for clock transition delays and contention in the shared memory system. We validate D&eacute;dale-Sim against measurement on NVIDIA Ampere, Hopper, and Blackwell GPUs. Its mean absolute errors in time and energy are 7.6-11.1% for single kernels, 1.6-3.5% for concurrent kernels, and 2.7-3.0% for multi-GPU training steps. We then use D&eacute;dale-Sim to evaluate spatiotemporal DVFS in three scenarios: distributed training, large language model serving with chunked prefill, and multi-tenant serving. Without slowing critical work, D&eacute;dale-Sim predicts that independent domains save 11.6%, 9.8%, and 17.6% of the energy on average in these scenarios on an A100, and 8.2% on an end-to-end training step. Exploring domain granularity, we find that one domain per graphics processing cluster (GPC), the GPU's existing core cluster, is the sweet spot: seven such domains occupy less than 0.7% of an A100 die, whereas finer domains add area and power for almost no further saving.
+  }
+}
