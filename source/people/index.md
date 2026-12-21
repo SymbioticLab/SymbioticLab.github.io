@@ -28,7 +28,6 @@ excerpt: "SymbioticLab current & past members"
 1. [Dr. Insu Jang](https://www.linkedin.com/in/insujang/) (2026) → NVIDIA Research
 
 ## Current Non-Ph.D. Students
-1. Aakash Puntambekar (CSE MSE)
 1. Letian Ruan (CSE BSE)
 1. Yash Singh (Mathematics & Physics BS)
 1. Shangdao Li (CSE BSE)
@@ -101,3 +100,4 @@ excerpt: "SymbioticLab current & past members"
 1. Jisang Ahn (CS-LSA BS) → Google
 1. Wonbin Jin (CSE MSE)
 1. David McDermott (CS-LSA & Interdisciplinary Physics BS) → Base Power
+1. Aakash Puntambekar (CSE MSE)
