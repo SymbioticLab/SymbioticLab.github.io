@@ -100,4 +100,4 @@ excerpt: "SymbioticLab current & past members"
 1. Jisang Ahn (CS-LSA BS) → Google
 1. Wonbin Jin (CSE MSE)
 1. David McDermott (CS-LSA & Interdisciplinary Physics BS) → Base Power
-1. Aakash Puntambekar (CSE MSE)
+1. Aakash Puntambekar (CSE MSE) → Ford
